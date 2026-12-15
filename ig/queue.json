@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "posts": [
     {
       "id": "2026-12-17-ai-jobs-ebook-teaser",
@@ -134,3 +135,7 @@
     }
   ]
 }
+=======
+  "posts": []
+}
+>>>>>>> acc2021 (Add privacy policy page (needed for YouTube API compliance review))
