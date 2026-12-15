@@ -1,3 +1,50 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "2026-12-17-ai-jobs-ebook-teaser",
+      "type": "carousel",
+      "at": "2026-12-17T12:15:00-06:00",
+      "approved": true,
+      "category": "business",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/01.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/02.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/03.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/04.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/05.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/06.jpg"
+      ],
+      "caption": "Stop sending the same resume to every job. 📄\n\nOur next free guide is on the way: Land the Interview with AI. It's a beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.\n\nTry one today. Prompt 6 (Bullet makeover) is on slide 4. Paste in your resume bullets and let AI turn duties into results. If a bullet needs a number, the prompt asks you for it instead of making one up.\n\nThe guide's first ground rule: \"Never invent experience.\" Use AI to say it better, and keep every word true. Check every fact, keep your address and phone out, and make it sound like you.\n\nFollow @noorandnext so you don't miss the free guide, and send this to someone who is job hunting right now.\n\nSource: \"Land the Interview with AI\" by the Noor & Next team (Prompt 6 and Ground Rules 1 to 4).\n\n#jobsearch #resumetips #aitools #muslimprofessionals #careeradvice #jobhunting",
+      "alt_text": [
+        "Slide 1: Stop sending the same resume to every job. AI can help you tailor each one in minutes, honestly.",
+        "Slide 2: Coming soon, free guide: Land the Interview with AI. A beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.",
+        "Slide 3: What's inside, seven steps: know your story, build your master resume, tailor it for every job, cover letters and outreach, find the right jobs faster, prepare for the interview, handle the offer.",
+        "Slide 4: Sneak peek, Prompt 6 Bullet makeover: Rewrite these resume bullets so each one shows a result, not just a duty. For each bullet give me 2 options. If a bullet needs a number to be strong, ask me for it instead of making one up.",
+        "Slide 5: Ground rule 1, never invent experience. Yes to clearer words and your real numbers; no to skills or results you don't have.",
+        "Slide 6: Follow @noorandnext so you don't miss the free guide. Send this to someone who is job hunting right now."
+      ],
+      "is_ai_generated": false
+    },
+    {
+      "id": "2026-12-17-ai-jobs-ebook-teaser-yt",
+      "platform": "youtube",
+      "type": "short",
+      "at": "2026-12-17T16:15:00-06:00",
+      "approved": true,
+      "category": "business",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/short.mp4"
+      ],
+      "title": "Stop sending the same resume to every job (free AI guide coming soon)",
+      "description": "Our next free guide, Land the Interview with AI, is on the way: 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine for your job hunt.\n\nTry Prompt 6 (Bullet makeover) today in ChatGPT, Claude or Gemini. Ground rule 1: never invent experience. Use AI to say it better, and keep every word true.\n\nSubscribe so you don't miss the free guide.\n\nSource: Land the Interview with AI, by the Noor & Next team.\nhttps://aisignaldaily.github.io/noorandnext/",
+      "tags": [
+        "job search",
+        "resume tips",
+        "AI tools",
+        "Muslim professionals",
+        "career advice"
+      ],
+      "is_ai_generated": false
+    }
+  ]
 }
