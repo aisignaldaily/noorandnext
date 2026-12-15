@@ -50,9 +50,9 @@
       "id": "2026-12-17-our-journey-pinned",
       "type": "carousel",
       "at": "2026-12-17T11:00:00-06:00",
-      "approved": false,
+      "approved": true,
       "category": "hadith",
-      "note": "Waiting for Raheel's yes to this exact post; then set approved true and approved_by raheel.",
+      "note": "Raheel approved this exact post on Dec 15, 2026 (decision card).",
       "media": [
         "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/01.jpg",
         "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/02.jpg",
@@ -78,7 +78,8 @@
         "The Prophet (peace be upon him) said: The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. Sahih al-Bukhari 1.",
         "So don't follow this page, unless you want both. Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
       ],
-      "is_ai_generated": false
+      "is_ai_generated": false,
+      "approved_by": "raheel"
     }
   ]
 }
