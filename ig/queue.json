@@ -80,6 +80,57 @@
       ],
       "is_ai_generated": false,
       "approved_by": "raheel"
+    },
+    {
+      "id": "2026-12-16-interview-tip-story",
+      "type": "story",
+      "at": "2026-12-16T13:30:00-06:00",
+      "approved": true,
+      "category": "business",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-interview-tip-story/01.jpg"
+      ],
+      "is_ai_generated": false
+    },
+    {
+      "id": "2026-12-16-cover-letter-carousel",
+      "type": "carousel",
+      "at": "2026-12-16T18:30:00-06:00",
+      "approved": true,
+      "category": "business",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/01.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/02.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/03.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/04.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/05.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/06.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/07.jpg",
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/08.jpg"
+      ],
+      "caption": "Stop writing cover letters from scratch. Let AI write the first draft, and you make every word true. ✍️\n\nThe 4 steps (about 15 minutes, free AI is enough):\n1. Paste the job post: ask for the 3 skills the role cares about most\n2. In the same chat, paste your CV (address, phone, email and ID numbers removed): match each skill to one real example, with no invented ones\n3. Ask for a 200-word letter using only those examples\n4. Read it out loud, check every fact and name, and add one line only you could write\n\nOur one rule: use AI to say it better, never to say what isn't true.\n\nSave this for your next application, and send it to the friend who's job hunting right now.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business (it has a whole chapter on AI for your career).\n\n#jobsearch #coverletter #aitools #muslimprofessionals #careeradvice",
+      "alt_text": [
+        "Stop writing cover letters from scratch. Let AI write the first draft. You make every word true.",
+        "A letter that fits the job beats a perfect generic one. 4 steps, about 15 minutes, free AI is enough.",
+        "Step 1: paste the job post and ask for the 3 skills the role cares about most.",
+        "Step 2: in the same chat, paste your CV without personal details and match each skill to one real example. Do not invent one.",
+        "Step 3: ask for a 200-word cover letter using only those examples.",
+        "Step 4: read it out loud, check every fact and name, add one sentence only you could write.",
+        "Our one rule: use AI to say it better, never to say what isn't true.",
+        "Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
+      ],
+      "is_ai_generated": false
+    },
+    {
+      "id": "2026-12-16-free-ebook-story",
+      "type": "story",
+      "at": "2026-12-16T20:30:00-06:00",
+      "approved": true,
+      "category": "business",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-free-ebook-story/01.jpg"
+      ],
+      "is_ai_generated": false
     }
   ]
 }
