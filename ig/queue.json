@@ -1,193 +1,250 @@
 {
-  "posts": [
-    {
-      "id": "2026-12-17-ai-jobs-ebook-teaser",
-      "type": "carousel",
-      "at": "2026-12-17T12:15:00-06:00",
-      "approved": true,
-      "category": "business",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/01.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/02.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/03.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/04.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/05.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/06.jpg"
-      ],
-      "caption": "Stop sending the same resume to every job. 📄\n\nOur next free guide is on the way: Land the Interview with AI. It's a beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.\n\nTry one today. Prompt 6 (Bullet makeover) is on slide 4. Paste in your resume bullets and let AI turn duties into results. If a bullet needs a number, the prompt asks you for it instead of making one up.\n\nThe guide's first ground rule: \"Never invent experience.\" Use AI to say it better, and keep every word true. Check every fact, keep your address and phone out, and make it sound like you.\n\nFollow @noorandnext so you don't miss the free guide, and send this to someone who is job hunting right now.\n\nSource: \"Land the Interview with AI\" by the Noor & Next team (Prompt 6 and Ground Rules 1 to 4).\n\n#jobsearch #resumetips #aitools #muslimprofessionals #careeradvice #jobhunting",
-      "alt_text": [
-        "Slide 1: Stop sending the same resume to every job. AI can help you tailor each one in minutes, honestly.",
-        "Slide 2: Coming soon, free guide: Land the Interview with AI. A beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.",
-        "Slide 3: What's inside, seven steps: know your story, build your master resume, tailor it for every job, cover letters and outreach, find the right jobs faster, prepare for the interview, handle the offer.",
-        "Slide 4: Sneak peek, Prompt 6 Bullet makeover: Rewrite these resume bullets so each one shows a result, not just a duty. For each bullet give me 2 options. If a bullet needs a number to be strong, ask me for it instead of making one up.",
-        "Slide 5: Ground rule 1, never invent experience. Yes to clearer words and your real numbers; no to skills or results you don't have.",
-        "Slide 6: Follow @noorandnext so you don't miss the free guide. Send this to someone who is job hunting right now."
-      ],
-      "is_ai_generated": false
-    },
-    {
-      "id": "2026-12-17-ai-jobs-ebook-teaser-yt",
-      "platform": "youtube",
-      "type": "short",
-      "at": "2026-12-17T16:15:00-06:00",
-      "approved": true,
-      "category": "business",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/short.mp4"
-      ],
-      "title": "Stop sending the same resume to every job (free AI guide coming soon)",
-      "description": "Our next free guide, Land the Interview with AI, is on the way: 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine for your job hunt.\n\nTry Prompt 6 (Bullet makeover) today in ChatGPT, Claude or Gemini. Ground rule 1: never invent experience. Use AI to say it better, and keep every word true.\n\nSubscribe so you don't miss the free guide.\n\nSource: Land the Interview with AI, by the Noor & Next team.\nhttps://aisignaldaily.github.io/noorandnext/",
-      "tags": [
-        "job search",
-        "resume tips",
-        "AI tools",
-        "Muslim professionals",
-        "career advice"
-      ],
-      "is_ai_generated": false
-    },
-    {
-      "id": "2026-12-17-our-journey-pinned",
-      "type": "carousel",
-      "at": "2026-12-15T17:45:00-06:00",
-      "approved": true,
-      "category": "hadith",
-      "note": "Raheel approved this exact post on Dec 15, 2026 (decision card).",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/01.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/02.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/03.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/04.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/05.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/06.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/07.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/08.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/09.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/10.jpg"
-      ],
-      "caption": "We almost didn't start this page.\n\nWe're Muslim physicians. We built Allyzent.com and LatisAI.com to help doctors use AI, and now they serve businesses in every industry.\n\nThen our own community started asking: how do I use AI to get a job? Can I earn halal with AI? Where do I start? AI is changing work fast, and too many of us are being sold shortcuts. We wanted to offer something honest instead.\n\nSo here's one place for both, plus one prompt you can try tonight (slide 7): daily du'as and Quran reminders with sources, and real AI skills for your work and business. We keep our faces off to keep the focus on the message. Make du'a for our intentions.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business.\n\nSend this to the friend who keeps saying AI isn't for them.\n\n#muslim #halal #muslimentrepreneur #ai #ummah",
-      "alt_text": [
-        "Don't follow this page. Unless you want your deen and your work to grow together.",
-        "We almost didn't start it. We're Muslim physicians. A new Instagram page was the last thing we had time for.",
-        "It started with doctors. We built Allyzent and Latis AI to help physicians use AI in their practices. Now both serve businesses in every industry.",
-        "Then our own community started asking: How do I use AI to get a job? Can I earn halal with AI? Where do I even start?",
-        "AI is changing work fast. Too many of us are being sold get rich with AI shortcuts. We wanted to offer something honest instead.",
-        "Your deen in the morning, a real AI skill by noon: daily du'as and Quran reminders with sources, AI for your job search and work, halal business ideas, free ebooks.",
-        "Try this tonight: paste a job post and your CV into a free AI and ask what 3 skills the role wants that your CV doesn't show yet, and how to show them honestly.",
-        "What you won't get here: our faces, income hype, haram shortcuts, or a hadith we haven't checked.",
-        "The Prophet (peace be upon him) said: The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. Sahih al-Bukhari 1.",
-        "So don't follow this page, unless you want both. Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
-      ],
-      "is_ai_generated": false,
-      "approved_by": "raheel",
-      "dm": {
-        "keyword": "GUIDE",
-        "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
-      }
-    },
-    {
-      "id": "2026-12-16-interview-tip-story",
-      "type": "story",
-      "at": "2026-12-16T13:30:00-06:00",
-      "approved": true,
-      "category": "business",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-interview-tip-story/01.jpg"
-      ],
-      "is_ai_generated": false
-    },
-    {
-      "id": "2026-12-16-cover-letter-carousel",
-      "type": "carousel",
-      "at": "2026-12-16T18:30:00-06:00",
-      "approved": true,
-      "category": "business",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/01.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/02.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/03.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/04.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/05.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/06.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/07.jpg",
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/08.jpg"
-      ],
-      "caption": "Stop writing cover letters from scratch. Let AI write the first draft, and you make every word true. ✍️\n\nThe 4 steps (about 15 minutes, free AI is enough):\n1. Paste the job post: ask for the 3 skills the role cares about most\n2. In the same chat, paste your CV (address, phone, email and ID numbers removed): match each skill to one real example, with no invented ones\n3. Ask for a 200-word letter using only those examples\n4. Read it out loud, check every fact and name, and add one line only you could write\n\nOur one rule: use AI to say it better, never to say what isn't true.\n\nSave this for your next application, and send it to the friend who's job hunting right now.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business (it has a whole chapter on AI for your career).\n\n#jobsearch #coverletter #aitools #muslimprofessionals #careeradvice",
-      "alt_text": [
-        "Stop writing cover letters from scratch. Let AI write the first draft. You make every word true.",
-        "A letter that fits the job beats a perfect generic one. 4 steps, about 15 minutes, free AI is enough.",
-        "Step 1: paste the job post and ask for the 3 skills the role cares about most.",
-        "Step 2: in the same chat, paste your CV without personal details and match each skill to one real example. Do not invent one.",
-        "Step 3: ask for a 200-word cover letter using only those examples.",
-        "Step 4: read it out loud, check every fact and name, add one sentence only you could write.",
-        "Our one rule: use AI to say it better, never to say what isn't true.",
-        "Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
-      ],
-      "is_ai_generated": false,
-      "dm": {
-        "keyword": "GUIDE",
-        "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
-      }
-    },
-    {
-      "id": "2026-12-16-free-ebook-story",
-      "type": "story",
-      "at": "2026-12-16T20:30:00-06:00",
-      "approved": true,
-      "category": "business",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-free-ebook-story/01.jpg"
-      ],
-      "is_ai_generated": false
-    },
-    {
-      "id": "2026-12-16-yt-dua-distress",
-      "platform": "youtube",
-      "type": "short",
-      "at": "2026-12-16T16:15:00-06:00",
-      "approved": true,
-      "approved_by": "raheel",
-      "category": "dua",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-yt-dua-distress/short.mp4"
-      ],
-      "title": "The du'a for when your chest feels tight #shorts",
-      "description": "When worry presses on your chest, the Prophet ﷺ said this du'a in times of distress.\n\n\"There is no god but Allah, the Great, the Tolerant, there is no god but Allah, the Lord of the Magnificent Throne There is no god but Allah, the Lord of the Heaven and the earth, the Lord of the Edifying Throne.\"\n\nSource: Sahih Muslim 2730a (sahih), narrated by Ibn 'Abbas. English via sunnah.com/muslim:2730. Ask a qualified scholar for rulings; we are not scholars.\n\nDu'a for the Moment #1. Next: the du'a for debt. Subscribe so you don't miss it.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
-      "tags": [
-        "dua",
-        "dua for distress",
-        "dua for anxiety",
-        "islam",
-        "muslim",
-        "hadith",
-        "sahih bukhari"
-      ],
-      "is_ai_generated": false,
-      "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
-    },
-    {
-      "id": "2026-12-18-yt-dua-debt",
-      "platform": "youtube",
-      "type": "short",
-      "at": "2026-12-18T16:15:00-06:00",
-      "approved": false,
-      "category": "dua",
-      "media": [
-        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-yt-dua-debt/short.mp4"
-      ],
-      "title": "The du'a for when debt keeps you awake #shorts",
-      "description": "The Prophet ﷺ sought refuge from eight things, worry and debt among them. Here is the du'a.\n\nSource: Sahih al-Bukhari 6369 (sahih). Translation: sunnah.com/bukhari:6369.\n\nDu'a for the Moment #2. Subscribe for more du'as with their sources.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
-      "tags": [
-        "dua",
-        "dua for debt",
-        "dua for worry",
-        "islam",
-        "muslim",
-        "hadith",
-        "sahih bukhari"
-      ],
-      "is_ai_generated": false,
-      "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
-    }
-  ]
+ "posts": [
+  {
+   "id": "2026-12-17-ai-jobs-ebook-teaser",
+   "type": "carousel",
+   "at": "2026-12-17T12:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/06.jpg"
+   ],
+   "caption": "Stop sending the same resume to every job. 📄\n\nOur next free guide is on the way: Land the Interview with AI. It's a beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.\n\nTry one today. Prompt 6 (Bullet makeover) is on slide 4. Paste in your resume bullets and let AI turn duties into results. If a bullet needs a number, the prompt asks you for it instead of making one up.\n\nThe guide's first ground rule: \"Never invent experience.\" Use AI to say it better, and keep every word true. Check every fact, keep your address and phone out, and make it sound like you.\n\nFollow @noorandnext so you don't miss the free guide, and send this to someone who is job hunting right now.\n\nSource: \"Land the Interview with AI\" by the Noor & Next team (Prompt 6 and Ground Rules 1 to 4).\n\n#jobsearch #resumetips #aitools #muslimprofessionals #careeradvice #jobhunting",
+   "alt_text": [
+    "Slide 1: Stop sending the same resume to every job. AI can help you tailor each one in minutes, honestly.",
+    "Slide 2: Coming soon, free guide: Land the Interview with AI. A beginner's job hunt system with 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine.",
+    "Slide 3: What's inside, seven steps: know your story, build your master resume, tailor it for every job, cover letters and outreach, find the right jobs faster, prepare for the interview, handle the offer.",
+    "Slide 4: Sneak peek, Prompt 6 Bullet makeover: Rewrite these resume bullets so each one shows a result, not just a duty. For each bullet give me 2 options. If a bullet needs a number to be strong, ask me for it instead of making one up.",
+    "Slide 5: Ground rule 1, never invent experience. Yes to clearer words and your real numbers; no to skills or results you don't have.",
+    "Slide 6: Follow @noorandnext so you don't miss the free guide. Send this to someone who is job hunting right now."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-17-ai-jobs-ebook-teaser-yt",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-17T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-ai-jobs-ebook-teaser/short.mp4"
+   ],
+   "title": "Stop sending the same resume to every job (free AI guide coming soon)",
+   "description": "Our next free guide, Land the Interview with AI, is on the way: 7 steps, 41 copy-and-paste prompts and a 30-minute daily routine for your job hunt.\n\nTry Prompt 6 (Bullet makeover) today in ChatGPT, Claude or Gemini. Ground rule 1: never invent experience. Use AI to say it better, and keep every word true.\n\nSubscribe so you don't miss the free guide.\n\nSource: Land the Interview with AI, by the Noor & Next team.\nhttps://aisignaldaily.github.io/noorandnext/",
+   "tags": [
+    "job search",
+    "resume tips",
+    "AI tools",
+    "Muslim professionals",
+    "career advice"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-17-our-journey-pinned",
+   "type": "carousel",
+   "at": "2026-12-15T17:45:00-06:00",
+   "approved": true,
+   "category": "hadith",
+   "note": "Raheel approved this exact post on Dec 15, 2026 (decision card).",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/07.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/08.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/09.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-our-journey-pinned/10.jpg"
+   ],
+   "caption": "We almost didn't start this page.\n\nWe're Muslim physicians. We built Allyzent.com and LatisAI.com to help doctors use AI, and now they serve businesses in every industry.\n\nThen our own community started asking: how do I use AI to get a job? Can I earn halal with AI? Where do I start? AI is changing work fast, and too many of us are being sold shortcuts. We wanted to offer something honest instead.\n\nSo here's one place for both, plus one prompt you can try tonight (slide 7): daily du'as and Quran reminders with sources, and real AI skills for your work and business. We keep our faces off to keep the focus on the message. Make du'a for our intentions.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business.\n\nSend this to the friend who keeps saying AI isn't for them.\n\n#muslim #halal #muslimentrepreneur #ai #ummah",
+   "alt_text": [
+    "Don't follow this page. Unless you want your deen and your work to grow together.",
+    "We almost didn't start it. We're Muslim physicians. A new Instagram page was the last thing we had time for.",
+    "It started with doctors. We built Allyzent and Latis AI to help physicians use AI in their practices. Now both serve businesses in every industry.",
+    "Then our own community started asking: How do I use AI to get a job? Can I earn halal with AI? Where do I even start?",
+    "AI is changing work fast. Too many of us are being sold get rich with AI shortcuts. We wanted to offer something honest instead.",
+    "Your deen in the morning, a real AI skill by noon: daily du'as and Quran reminders with sources, AI for your job search and work, halal business ideas, free ebooks.",
+    "Try this tonight: paste a job post and your CV into a free AI and ask what 3 skills the role wants that your CV doesn't show yet, and how to show them honestly.",
+    "What you won't get here: our faces, income hype, haram shortcuts, or a hadith we haven't checked.",
+    "The Prophet (peace be upon him) said: The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. Sahih al-Bukhari 1.",
+    "So don't follow this page, unless you want both. Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
+   ],
+   "is_ai_generated": false,
+   "approved_by": "raheel",
+   "dm": {
+    "keyword": "GUIDE",
+    "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
+   }
+  },
+  {
+   "id": "2026-12-16-interview-tip-story",
+   "type": "story",
+   "at": "2026-12-16T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-interview-tip-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-16-cover-letter-carousel",
+   "type": "carousel",
+   "at": "2026-12-16T18:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/07.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-cover-letter-carousel/08.jpg"
+   ],
+   "caption": "Stop writing cover letters from scratch. Let AI write the first draft, and you make every word true. ✍️\n\nThe 4 steps (about 15 minutes, free AI is enough):\n1. Paste the job post: ask for the 3 skills the role cares about most\n2. In the same chat, paste your CV (address, phone, email and ID numbers removed): match each skill to one real example, with no invented ones\n3. Ask for a 200-word letter using only those examples\n4. Read it out loud, check every fact and name, and add one line only you could write\n\nOur one rule: use AI to say it better, never to say what isn't true.\n\nSave this for your next application, and send it to the friend who's job hunting right now.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business (it has a whole chapter on AI for your career).\n\n#jobsearch #coverletter #aitools #muslimprofessionals #careeradvice",
+   "alt_text": [
+    "Stop writing cover letters from scratch. Let AI write the first draft. You make every word true.",
+    "A letter that fits the job beats a perfect generic one. 4 steps, about 15 minutes, free AI is enough.",
+    "Step 1: paste the job post and ask for the 3 skills the role cares about most.",
+    "Step 2: in the same chat, paste your CV without personal details and match each skill to one real example. Do not invent one.",
+    "Step 3: ask for a 200-word cover letter using only those examples.",
+    "Step 4: read it out loud, check every fact and name, add one sentence only you could write.",
+    "Our one rule: use AI to say it better, never to say what isn't true.",
+    "Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
+   ],
+   "is_ai_generated": false,
+   "dm": {
+    "keyword": "GUIDE",
+    "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
+   }
+  },
+  {
+   "id": "2026-12-16-free-ebook-story",
+   "type": "story",
+   "at": "2026-12-16T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-free-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-16-yt-dua-distress",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-16T16:15:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "dua",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-yt-dua-distress/short.mp4"
+   ],
+   "title": "The du'a for when your chest feels tight #shorts",
+   "description": "When worry presses on your chest, the Prophet ﷺ said this du'a in times of distress.\n\n\"There is no god but Allah, the Great, the Tolerant, there is no god but Allah, the Lord of the Magnificent Throne There is no god but Allah, the Lord of the Heaven and the earth, the Lord of the Edifying Throne.\"\n\nSource: Sahih Muslim 2730a (sahih), narrated by Ibn 'Abbas. English via sunnah.com/muslim:2730. Ask a qualified scholar for rulings; we are not scholars.\n\nDu'a for the Moment #1. Next: the du'a for debt. Subscribe so you don't miss it.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
+   "tags": [
+    "dua",
+    "dua for distress",
+    "dua for anxiety",
+    "islam",
+    "muslim",
+    "hadith",
+    "sahih bukhari"
+   ],
+   "is_ai_generated": false,
+   "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
+  },
+  {
+   "id": "2026-12-18-yt-dua-debt",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-18T16:15:00-06:00",
+   "approved": false,
+   "category": "dua",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-yt-dua-debt/short.mp4"
+   ],
+   "title": "The du'a for when debt keeps you awake #shorts",
+   "description": "The Prophet ﷺ sought refuge from eight things, worry and debt among them. Here is the du'a.\n\nSource: Sahih al-Bukhari 6369 (sahih). Translation: sunnah.com/bukhari:6369.\n\nDu'a for the Moment #2. Subscribe for more du'as with their sources.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
+   "tags": [
+    "dua",
+    "dua for debt",
+    "dua for worry",
+    "islam",
+    "muslim",
+    "hadith",
+    "sahih bukhari"
+   ],
+   "is_ai_generated": false,
+   "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
+  },
+  {
+   "id": "2026-12-17-tip-story-ask-ai",
+   "type": "story",
+   "at": "2026-12-17T09:00:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-tip-story-ask-ai/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-17-reply-story-barriers",
+   "type": "story",
+   "at": "2026-12-17T15:00:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-reply-story-barriers/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-17-halal-ai-checklist",
+   "type": "carousel",
+   "at": "2026-12-17T18:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/07.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/08.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-17-halal-ai-checklist/09.jpg"
+   ],
+   "caption": "Don't use AI in your business until you can say yes to these 5. ✅\n\n1. Is everything the AI wrote actually true about your product, service or skills?\n2. Have you verified every fact, number and quote?\n3. Are you keeping your customers' private details out of the chat?\n4. Is the product, service or content itself halal? (Unsure? Ask a qualified scholar.)\n5. If your customer knew how this was made, would they feel misled?\n\nAI drafts. You decide. Everything under your name is yours to answer for.\n\nThis is Chapter 2 of our free ebook, Halal AI for Your Business, which has the sources behind each question, 10 ways to use AI this week and a 7-day plan.\n\nFollow @noorandnext, then comment GUIDE and we'll DM you the ebook. Save this for your screen, and send it to a Muslim business owner who's trying AI.\n\nNext: what to do when AI gets it wrong.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#halalbusiness #muslimentrepreneur #aitools #smallbusiness #muslimowned",
+   "alt_text": [
+    "Don't use AI in your business until you can say yes to these 5. Five questions, under two minutes.",
+    "AI is fast. Fast and unchecked is how trust gets lost. AI drafts, you decide.",
+    "1. Is everything the AI wrote actually true about your product, service or skills?",
+    "2. Have you verified every fact, number and quote?",
+    "3. Are you keeping your customers' private details out of the chat?",
+    "4. Is the product, service or content itself halal? If you're unsure, ask a qualified scholar.",
+    "5. If your customer knew how this was made, would they feel misled?",
+    "Recap before you publish: is it true, did I check it, is their data safe, is the purpose halal, would they feel misled?",
+    "Save it. Follow @noorandnext, then comment GUIDE and we'll DM you the free ebook. Next: what to do when AI gets it wrong."
+   ],
+   "is_ai_generated": false,
+   "dm": {
+    "keyword": "GUIDE",
+    "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
+   }
+  }
+ ]
 }
