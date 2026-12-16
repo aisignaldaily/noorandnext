@@ -79,7 +79,11 @@
         "So don't follow this page, unless you want both. Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
       ],
       "is_ai_generated": false,
-      "approved_by": "raheel"
+      "approved_by": "raheel",
+      "dm": {
+        "keyword": "GUIDE",
+        "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
+      }
     },
     {
       "id": "2026-12-16-interview-tip-story",
@@ -119,7 +123,11 @@
         "Our one rule: use AI to say it better, never to say what isn't true.",
         "Follow @noorandnext, then comment GUIDE and we'll DM you our free ebook, Halal AI for Your Business."
       ],
-      "is_ai_generated": false
+      "is_ai_generated": false,
+      "dm": {
+        "keyword": "GUIDE",
+        "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
+      }
     },
     {
       "id": "2026-12-16-free-ebook-story",
