@@ -145,7 +145,8 @@
       "platform": "youtube",
       "type": "short",
       "at": "2026-12-16T16:15:00-06:00",
-      "approved": false,
+      "approved": true,
+      "approved_by": "raheel",
       "category": "dua",
       "media": [
         "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-yt-dua-distress/short.mp4"
