@@ -139,6 +139,54 @@
         "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-free-ebook-story/01.jpg"
       ],
       "is_ai_generated": false
+    },
+    {
+      "id": "2026-12-16-yt-dua-distress",
+      "platform": "youtube",
+      "type": "short",
+      "at": "2026-12-16T16:15:00-06:00",
+      "approved": false,
+      "category": "dua",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-16-yt-dua-distress/short.mp4"
+      ],
+      "title": "The du'a for when your chest feels tight #shorts",
+      "description": "When worry presses on your chest, the Prophet ﷺ said this du'a in times of distress.\n\nSource: Sahih al-Bukhari 6345 (sahih), narrated by Ibn 'Abbas. English meaning is our translation; check sunnah.com/bukhari:6345.\n\nDu'a for the Moment #1. Next: the du'a for debt. Subscribe so you don't miss it.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
+      "tags": [
+        "dua",
+        "dua for distress",
+        "dua for anxiety",
+        "islam",
+        "muslim",
+        "hadith",
+        "sahih bukhari"
+      ],
+      "is_ai_generated": false,
+      "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
+    },
+    {
+      "id": "2026-12-18-yt-dua-debt",
+      "platform": "youtube",
+      "type": "short",
+      "at": "2026-12-18T16:15:00-06:00",
+      "approved": false,
+      "category": "dua",
+      "media": [
+        "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-yt-dua-debt/short.mp4"
+      ],
+      "title": "The du'a for when debt keeps you awake #shorts",
+      "description": "The Prophet ﷺ sought refuge from eight things, worry and debt among them. Here is the du'a.\n\nSource: Sahih al-Bukhari 6369 (sahih). Translation: sunnah.com/bukhari:6369.\n\nDu'a for the Moment #2. Subscribe for more du'as with their sources.\n\nFree ebook and guides: https://aisignaldaily.github.io/noorandnext/",
+      "tags": [
+        "dua",
+        "dua for debt",
+        "dua for worry",
+        "islam",
+        "muslim",
+        "hadith",
+        "sahih bukhari"
+      ],
+      "is_ai_generated": false,
+      "note": "Waiting for Raheel's yes (faith post). Set approved true + approved_by raheel only after he approves this exact Short."
     }
   ]
 }
