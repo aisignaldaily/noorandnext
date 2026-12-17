@@ -279,6 +279,60 @@
     "message": "JazakAllahu khayran for following! Here's your free ebook, Halal AI for Your Business (no sign-up): https://aisignaldaily.github.io/noorandnext/free/"
    },
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-18-tip-story-doubt",
+   "type": "story",
+   "at": "2026-12-18T09:00:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-tip-story-doubt/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-18-pick-guide-story",
+   "type": "story",
+   "at": "2026-12-18T15:00:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-pick-guide-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-18-ebook-story",
+   "type": "story",
+   "at": "2026-12-18T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-18-halal-ai-checklist-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-18T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-18-halal-ai-checklist-short/short.mp4"
+   ],
+   "title": "Don't use AI in your business until you can say yes to these 5 #shorts",
+   "description": "Five questions to ask before you use AI in your business: is it true, did you check it, is customer data safe, is the purpose halal, would they feel misled? AI drafts, you decide.\n\nFree ebook, Halal AI for Your Business: https://aisignaldaily.github.io/noorandnext/free/\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Not a scholar: for rulings, ask a qualified scholar.",
+   "tags": [
+    "AI for business",
+    "halal business",
+    "Muslim entrepreneur",
+    "AI tools",
+    "small business"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
