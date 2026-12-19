@@ -392,6 +392,74 @@
     "career advice"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-20-verify-ai-carousel",
+   "type": "carousel",
+   "at": "2026-12-20T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Don’t trust AI’s facts until you do this. ✅\n\nAI can sound sure and be wrong. It can invent a statistic, a quote, a date or even a web link. If your name is on it, you answer for it. Four checks, about 5 minutes, free AI is enough:\n\n1. Ask it: which parts are you least sure of? Mark every number, date, name and quote I should verify. (Still skim the rest. It can miss things.)\n2. Open every source it gives you. No source, or a dead link? Treat the claim as unproven.\n3. Compare prices and dates with the company’s own site, rules with the official regulator’s page, names with the person’s own profile.\n4. Can’t verify it? Cut it, or say only what you know.\n\nAI helps you draft. You make it true.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (it has a 5-point checklist for using AI the halal way). Save this for the next time AI writes something for you.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#aitools #halalbusiness #muslimentrepreneur #factcheck #smallbusiness",
+   "alt_text": [
+    "Don’t trust AI’s facts until you do this. Four checks, about 5 minutes.",
+    "AI can sound sure and be wrong about facts and links. If your name is on it, you answer for it.",
+    "Check 1: ask the AI which parts it is least sure of, then still skim the rest.",
+    "Check 2: open every source yourself. No source or a dead link means unproven.",
+    "Check 3: compare with the official page for prices, rules and names.",
+    "Check 4: can’t verify it? Cut it. AI helps you draft, you make it true.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-20-verify-ai-story",
+   "type": "story",
+   "at": "2026-12-20T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-20-ebook-story",
+   "type": "story",
+   "at": "2026-12-20T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-20-verify-ai-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-20T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-20-verify-ai-short/short.mp4"
+   ],
+   "title": "Don’t trust AI’s facts until you do this (4 checks) #shorts",
+   "description": "Four quick checks before you use anything AI wrote: ask what it is unsure about, open every source, compare with the official page, and cut what you can’t verify. AI drafts, you make it true.\n\nFree ebook, Halal AI for Your Business: https://aisignaldaily.github.io/noorandnext/free/\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "AI tips",
+    "fact check",
+    "small business"
+   ],
+   "is_ai_generated": true
   }
  ]
 }
