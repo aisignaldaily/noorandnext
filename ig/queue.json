@@ -544,6 +544,74 @@
     "https://aisignaldaily.github.io/noorandnext/ig/2026-12-27-quran-20-25-28-story/01.jpg"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-21-interview-ai-carousel",
+   "type": "carousel",
+   "at": "2026-12-21T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Don’t ask AI to “write a post.” Do this first. ✍️\n\nA blank request gets a generic post. Give AI your real details and it can write something that sounds like you, and is true. Three steps, about 10 minutes, free AI is enough:\n\n1. Let it interview you: “Interview me about my business, one question at a time: who I help, what they struggle with, and what I really offer. Then summarize it in 5 lines.”\n2. Paste the summary and ask: “Write 3 short post versions using only these facts. Do not add claims, numbers or reviews.”\n3. Pick the one that sounds like you, change any line you wouldn’t say, and check every claim.\n\nAI drafts. You stay honest.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (it has 10 ways to use AI in your business this week). Save this for the next time you need a post.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#aitools #halalbusiness #muslimentrepreneur #smallbusiness #contentcreation",
+   "alt_text": [
+    "Don’t ask AI to “write a post.” Do this first. Three steps, about 10 minutes.",
+    "A blank request gets a generic post. Give AI your real details and let it ask you the questions.",
+    "Step 1: let AI interview you about your business, then summarize it in 5 lines.",
+    "Step 2: ask for 3 post versions using only those true facts, with no invented claims.",
+    "Step 3: pick the one that sounds like you and check every claim.",
+    "AI drafts. You stay honest. Never post a result or review you can’t back up.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-21-interview-ai-story",
+   "type": "story",
+   "at": "2026-12-21T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-21-ebook-story",
+   "type": "story",
+   "at": "2026-12-21T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-21-interview-ai-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-21T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-21-interview-ai-short/short.mp4"
+   ],
+   "title": "Don’t ask AI to “write a post” (do this first) #shorts",
+   "description": "Three steps before you ask AI for your next post: let it interview you, give it only true facts, then pick the version that sounds like you and check every claim. AI drafts, you stay honest.\n\nFree ebook, Halal AI for Your Business: https://aisignaldaily.github.io/noorandnext/free/\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "AI tips",
+    "small business",
+    "content creation"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
