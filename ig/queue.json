@@ -508,6 +508,42 @@
     "https://aisignaldaily.github.io/noorandnext/ig/2026-12-24-bukhari-6407-story/01.jpg"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-25-quran-112-story",
+   "type": "story",
+   "at": "2026-12-25T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-25-quran-112-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-26-quran-94-7-8-story",
+   "type": "story",
+   "at": "2026-12-26T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-quran-94-7-8-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-27-quran-20-25-28-story",
+   "type": "story",
+   "at": "2026-12-27T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-27-quran-20-25-28-story/01.jpg"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
