@@ -117,3 +117,7 @@ th{background:#efe8da}
 .socials{display:flex;gap:16px;flex-wrap:wrap}
 .socials a{color:var(--ink);text-decoration:none;font-weight:600}
 .socials a:hover{color:var(--gold)}
+
+.follow-row{margin-top:10px;font-size:16px;color:var(--ink)}
+.follow-row a{color:var(--green);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.follow-row a:hover{color:var(--gold)}
