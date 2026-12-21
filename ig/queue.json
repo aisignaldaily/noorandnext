@@ -698,6 +698,74 @@
     "Pick one for this week. Follow @noorandnext to support our free reminders."
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-22-ai-wrong-carousel",
+   "type": "carousel",
+   "at": "2026-12-22T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Don’t delete the chat when AI gets it wrong. Do this instead. 🛠️\n\nWrong answers happen: AI predicts likely words, so it can be confident and still wrong about a fact, a number or a date. Your job is to catch it and fix it. Four steps, about 5 minutes, free AI is enough:\n\n1. Say exactly what’s wrong and give the truth: “That is incorrect: [what was wrong]. The correct fact, from [official source], is: [paste it]. Redo your answer using only this.”\n2. Ask: “Which parts of your answer came from what I gave you, and which parts did you add?” Anything it added needs a check.\n3. Still off? Compare with the official source. If it keeps repeating the mistake, open a new chat and paste only the true facts.\n4. If a wrong claim already went out, correct it plainly and say what changed.\n\nAI drafts. You stay honest.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (it has a 5-point checklist for using AI the halal way). Save this for the next time AI gets it wrong.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#aitools #halalbusiness #muslimentrepreneur #smallbusiness #aitips",
+   "alt_text": [
+    "Don’t delete the chat when AI gets it wrong. Do this instead: four steps.",
+    "Wrong answers happen. AI can be confident and still wrong about a fact, a number or a date.",
+    "Step 1: say exactly what is wrong and give it the correct fact from an official source.",
+    "Step 2: ask which parts it got from you and which parts it added, then check those.",
+    "Step 3: still off? Compare with the official source or start a new chat with only true facts.",
+    "Step 4: if a wrong claim went out, correct it plainly and say what changed.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-22-ai-wrong-story",
+   "type": "story",
+   "at": "2026-12-22T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-22-ebook-story",
+   "type": "story",
+   "at": "2026-12-22T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-22-ai-wrong-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-22T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-22-ai-wrong-short/short.mp4"
+   ],
+   "title": "Don’t delete the chat when AI gets it wrong (do this) #shorts",
+   "description": "Follow us on Instagram: @noorandnext (instagram.com/noorandnext)\nFree ebook, Halal AI for Your Business: https://aisignaldaily.github.io/noorandnext/free/\n\nFour steps when AI gives a wrong answer: say what is wrong and give the correct fact, ask what it added, check the source or start a new chat, and correct any wrong claim that already went out. AI drafts, you stay honest.\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "AI tips",
+    "small business",
+    "fact check"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
