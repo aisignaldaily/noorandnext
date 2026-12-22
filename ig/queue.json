@@ -766,6 +766,74 @@
     "fact check"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-23-ai-interview-carousel",
+   "type": "carousel",
+   "at": "2026-12-23T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Don’t walk into your interview cold. Let AI play the interviewer. 🎤\n\nReading answers in your head feels easy. Saying them out loud is different, and AI is a patient practice partner. Four steps, about 20 minutes, free AI is enough:\n\n1. Paste the job post and ask: “Ask me the 5 questions I’m most likely to get for this role, one at a time. Wait for my answer before the next one.”\n2. Answer out loud with your own real examples: the situation, what you did, what happened.\n3. After each answer, ask: “What was strong, what was unclear, and what could I add? Don’t invent any details I didn’t give you.”\n4. Prepare 3 questions to ask them. Keep only the ones you truly want answered.\n\nPractice with AI. Never pretend to be someone you’re not.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (it has a whole chapter on AI for your career). Send this to a friend with an interview coming up.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#interviewtips #jobsearch #aitools #muslimprofessionals #careeradvice",
+   "alt_text": [
+    "Don’t walk into your interview cold. Let AI play the interviewer. Four steps.",
+    "Say your answers out loud before the real interview. AI is a patient practice partner.",
+    "Step 1: paste the job post and ask for the 5 questions you’re most likely to get, one at a time.",
+    "Step 2: answer with your own true stories: the situation, what you did, what happened.",
+    "Step 3: ask what was strong, unclear and what to add, without inventing details.",
+    "Step 4: prepare 3 questions for them. Practice, never pretend.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-23-ai-interview-story",
+   "type": "story",
+   "at": "2026-12-23T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-23-ebook-story",
+   "type": "story",
+   "at": "2026-12-23T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-23-ai-interview-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-23T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-23-ai-interview-short/short.mp4"
+   ],
+   "title": "Practice your interview with AI (free, honest method) #shorts",
+   "description": "Follow us on Instagram: @noorandnext (instagram.com/noorandnext)\nFree ebook, Halal AI for Your Business (it has a whole chapter on AI for your career): https://aisignaldaily.github.io/noorandnext/free/\n\nFour steps to practice an interview with free AI: get the likely questions, answer out loud with your own true stories, ask for feedback without invented details, and prepare three questions for them. Practice, never pretend.\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "interview tips",
+    "job search",
+    "AI tips"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
