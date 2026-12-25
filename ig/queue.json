@@ -970,6 +970,74 @@
     "AI tips"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-26-ai-customer-reply-carousel",
+   "type": "carousel",
+   "at": "2026-12-26T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Customer messages piling up? Reply fast with AI, without sounding like a robot. 💬\n\nA quick, warm reply builds trust. AI writes the first draft, and you bring the warmth and the facts. Four steps, about 10 minutes, free AI is enough:\n\n1. Give the context: “I run a small [business]. A customer wrote: [message]. Write a warm, short reply. Use only the facts I give you.”\n2. Ask for two versions: “Give me two versions: one friendly, one more formal. Keep each under 80 words.”\n3. Add what only you know: order dates, your own details, what you will actually do, and by when. Never promise something you can’t deliver.\n4. Keep private data out. Leave out full names, phone numbers, addresses and payment details when you paste into a free AI. An amanah is a trust.\n\nUse AI to help, never to invent. Honest work is part of our deen.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (10 ways to use AI in your business this week). Send this to a friend who runs a small business.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#smallbusiness #customerservice #aitools #muslimentrepreneurs #businesstips",
+   "alt_text": [
+    "Reply fast with AI without sounding like a robot. Four steps.",
+    "A quick reply builds trust. AI writes the draft, you bring the warmth and facts.",
+    "Step 1: tell AI who you are, what the customer wrote, and to use only your facts.",
+    "Step 2: ask for a friendly and a more formal version under 80 words.",
+    "Step 3: add real details and never promise what you can’t deliver.",
+    "Step 4: keep private customer data out of free AI tools. An amanah is a trust.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-26-ai-customer-reply-story",
+   "type": "story",
+   "at": "2026-12-26T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-26-ebook-story",
+   "type": "story",
+   "at": "2026-12-26T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-26-ai-customer-reply-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-26T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-26-ai-customer-reply-short/short.mp4"
+   ],
+   "title": "Reply to customers with AI (without sounding like a robot) #shorts",
+   "description": "Follow us on Instagram: @noorandnext (instagram.com/noorandnext)\nFree ebook, Halal AI for Your Business (10 ways to use AI in your business this week): https://aisignaldaily.github.io/noorandnext/free/\n\nFour steps to answer customer messages with free AI: give the context, ask for two versions, add your real details, and keep private customer data out. Use AI to help, never to invent.\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "small business",
+    "customer service",
+    "AI tips"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
