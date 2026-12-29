@@ -1242,6 +1242,74 @@
     "AI tips"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-30-ai-meeting-notes-carousel",
+   "type": "carousel",
+   "at": "2026-12-30T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Meeting notes a mess? Turn them into clear action items with AI. 📝\n\nMany meetings fail after they end, because nobody remembers who agreed to what. AI can sort messy notes in seconds, and you confirm it’s right. Four simple steps, free AI is enough:\n\n1. Paste your notes: “Here are my notes from a meeting: [notes]. List the decisions made and the action items, with who owns each one.”\n2. Find the gaps: “Which action items have no owner or deadline? Don’t guess, just list them.”\n3. Fill in the truth. Check each owner and date against what was actually said, or ask the people involved. Never let AI invent a deadline.\n4. Ask for a 5-line summary, fix it, and send it the same day. Keep private or sensitive details out of free AI tools. Keeping a trust is part of our deen.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (10 ways to use AI in your business this week). Send this to a friend who sits in too many meetings.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#productivity #meetings #aitools #muslimprofessionals #worktips",
+   "alt_text": [
+    "Turn messy meeting notes into clear action items with AI. Four simple steps.",
+    "Many meetings fail after they end. AI sorts notes, you confirm them.",
+    "Step 1: paste your notes and ask for decisions and action items with owners.",
+    "Step 2: ask which action items have no owner or deadline, without guessing.",
+    "Step 3: add owners and dates you confirm. Never let AI invent a deadline.",
+    "Step 4: ask for a 5-line recap and send it the same day. Keep sensitive details out of free AI.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-30-ai-meeting-notes-story",
+   "type": "story",
+   "at": "2026-12-30T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-30-ebook-story",
+   "type": "story",
+   "at": "2026-12-30T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-30-ai-meeting-notes-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2026-12-30T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-30-ai-meeting-notes-short/short.mp4"
+   ],
+   "title": "Turn meeting notes into action items with AI #shorts",
+   "description": "Follow us on Instagram: @noorandnext (instagram.com/noorandnext)\nFree ebook, Halal AI for Your Business (10 ways to use AI in your business this week): https://aisignaldaily.github.io/noorandnext/free/\n\nFour simple steps to turn messy meeting notes into clear action items with free AI: paste your notes, find the gaps, confirm owners and dates yourself, and send a short recap.\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "meetings",
+    "productivity",
+    "AI tips"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
