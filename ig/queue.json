@@ -1378,6 +1378,90 @@
     "AI tips"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2026-12-31-quran-13-28-story",
+   "type": "story",
+   "at": "2026-12-31T10:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2026-12-31-quran-13-28-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-01-quran-2-152-story",
+   "type": "story",
+   "at": "2027-01-01T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-01-quran-2-152-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-02-quran-103-story",
+   "type": "story",
+   "at": "2027-01-02T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-quran-103-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-03-quran-3-139-story",
+   "type": "story",
+   "at": "2027-01-03T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-03-quran-3-139-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-04-quran-25-74-dua-story",
+   "type": "story",
+   "at": "2027-01-04T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "dua",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-04-quran-25-74-dua-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-05-quran-3-8-dua-story",
+   "type": "story",
+   "at": "2027-01-05T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "dua",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-05-quran-3-8-dua-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-06-quran-93-4-5-story",
+   "type": "story",
+   "at": "2027-01-06T08:00:00-06:00",
+   "approved": true,
+   "approved_by": "raheel",
+   "category": "quran",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-06-quran-93-4-5-story/01.jpg"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
