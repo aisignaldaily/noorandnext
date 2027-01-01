@@ -1530,6 +1530,74 @@
     "AI tips"
    ],
    "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-02-ai-bio-carousel",
+   "type": "carousel",
+   "at": "2027-01-02T11:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/01.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/02.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/03.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/04.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/05.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/06.jpg",
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-carousel/07.jpg"
+   ],
+   "caption": "Bismillah. Stuck writing your bio? Write an “About me” that sounds like you, with AI. ✍️\n\nYour bio is the first thing people read on LinkedIn, your website or a CV summary. AI drafts, and you keep it true. Four simple steps, free AI is a good start:\n\n1. List your true facts: “Write a 50-word bio for [platform] using only these facts: [your role, years, what you help people with]. Don’t add anything else.”\n2. Get three versions: “Give me 3 versions: warm, professional and short. Use simple words and no buzzwords.”\n3. Cut every claim you can’t back up. “Best”, “leading”, “guaranteed results”? Delete them. Keep what you could explain to a client’s face.\n4. Add one real detail: why you do this work, or what you care about. Truthful speech is part of our deen.\n\nFollow @noorandnext, then tap the link in our bio for our free ebook, Halal AI for Your Business (it includes AI for your career with copy-paste prompts). Send this to a friend updating their profile.\n\nMay Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com. Want hands-on help growing a business with AI? DM GROW, no pressure.\n\n#personalbranding #linkedintips #aitools #muslimprofessionals #careeradvice",
+   "alt_text": [
+    "Write an About me that sounds like you, with AI. Four simple steps.",
+    "Your bio is the first thing people read. AI drafts, you keep it true.",
+    "Step 1: give AI only your true facts and ask for a 50-word bio.",
+    "Step 2: ask for three versions: warm, professional and short.",
+    "Step 3: cut every claim you cannot back up.",
+    "Step 4: add one real personal detail. Truthful speech is part of our deen.",
+    "Follow @noorandnext and tap the link in our bio for the free ebook Halal AI for Your Business."
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-02-ai-bio-story",
+   "type": "story",
+   "at": "2027-01-02T13:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-02-ebook-story",
+   "type": "story",
+   "at": "2027-01-02T20:30:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ebook-story/01.jpg"
+   ],
+   "is_ai_generated": false
+  },
+  {
+   "id": "2027-01-02-ai-bio-short",
+   "platform": "youtube",
+   "type": "short",
+   "at": "2027-01-02T16:15:00-06:00",
+   "approved": true,
+   "category": "business",
+   "media": [
+    "https://aisignaldaily.github.io/noorandnext/ig/2027-01-02-ai-bio-short/short.mp4"
+   ],
+   "title": "Write your bio with AI (honestly) #shorts",
+   "description": "Follow us on Instagram: @noorandnext (instagram.com/noorandnext)\nFree ebook, Halal AI for Your Business (includes AI for your career with copy-paste prompts): https://aisignaldaily.github.io/noorandnext/free/\n\nFour simple steps to write an honest About me with free AI: give it only true facts, ask for three versions, cut claims you can't prove, and add one real detail.\n\nSubscribe for more free AI tips.\n\nBismillah. May Allah put barakah in your work. Ameen.\n\nMade by Muslim physicians, founders of Allyzent.com and LatisAI.com.",
+   "tags": [
+    "personal branding",
+    "linkedin",
+    "AI tips"
+   ],
+   "is_ai_generated": false
   }
  ]
 }
